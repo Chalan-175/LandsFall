@@ -409,7 +409,7 @@ LandsFallの組み立ては完了です。[LandsFall Harbour](https://chalan-175
 > [!TIP]
 > - LandsFallのトラックパッドは、レイヤー1・2を除く任意のレイヤーで有効化できます。デフォルトではレイヤー6・7で有効になります。
 > - トラックパッドの慣性スクロールやカーソル加速の設定は、Windows以外のOSで有効です。Windowsではタッチパッドとして認識され、感度やジェスチャーの設定はOS設定から行う必要があります。
-> - macOSでトラックパッドの操作感を調整するには、[LinearMouse](https://linearmouse.app/ja-JP/)の利用をおすすめします。
+> - macOSでトラックパッドの操作感を調整するには、[BetterTouchTool](https://folivora.ai/)の利用をおすすめします。
 
 ## 基本の使い方
 
